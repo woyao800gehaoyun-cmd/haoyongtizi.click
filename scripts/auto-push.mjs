@@ -6,7 +6,7 @@ const env = {
   ...process.env,
   GIT_TERMINAL_PROMPT: '0',
   GCM_INTERACTIVE: 'never',
-  GIT_SSH_COMMAND: 'ssh -o BatchMode=yes -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new'
+  GIT_SSH_COMMAND: 'ssh -i ~/.ssh/id_ed25519_woyao -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new'
 };
 
 function runGit(args, timeout = 45000) {
