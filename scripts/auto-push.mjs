@@ -5,7 +5,8 @@ const msg = process.argv.slice(2).join(' ').trim() || `chore: update site (${new
 const env = {
   ...process.env,
   GIT_TERMINAL_PROMPT: '0',
-  GCM_INTERACTIVE: 'never'
+  GCM_INTERACTIVE: 'never',
+  GIT_SSH_COMMAND: 'ssh -o BatchMode=yes -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new'
 };
 
 function runGit(args, timeout = 45000) {
@@ -20,11 +21,9 @@ function runGit(args, timeout = 45000) {
 try {
   runGit(['add', '-A']);
   const status = runGit(['status', '--porcelain']);
-  if (!status) {
-    console.log('[auto-push] 工作区无变更，跳过提交与推送。');
-    process.exit(0);
+  if (status) {
+    runGit(['commit', '-m', msg]);
   }
-  runGit(['commit', '-m', msg]);
   runGit(['push', '-u', 'origin', 'main'], 90000);
   const sha = runGit(['rev-parse', '--short', 'HEAD']);
   console.log(`[auto-push] 推送成功 -> origin/main (${sha})`);
