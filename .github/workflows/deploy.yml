@@ -1,0 +1,45 @@
+name: Build, Audit & Deploy (haoyongtizi.click)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Build VitePress + Sitemap + Pagefind
+        run: npm run build
+
+      - name: Run full data, link, content & SEO audits
+        run: npm run audit:all
+
+      - name: Deploy to Cloudflare Pages (when secrets are configured)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && secrets.CLOUDFLARE_API_TOKEN != ''
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy .vitepress/dist --project-name=haoyongtizi-click --branch=main
+
+      - name: Notify IndexNow after main push
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: node scripts/indexnow.mjs || true

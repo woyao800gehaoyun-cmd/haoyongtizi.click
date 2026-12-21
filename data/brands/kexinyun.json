@@ -1,0 +1,62 @@
+{
+  "id": "brand-kexinyun",
+  "archiveCode": "TA-06",
+  "name": "可信云",
+  "slug": "kexinyun",
+  "status": "active",
+  "featured": true,
+  "tagline": "15 元/60G 月付小包起步 · 最高提供 1.2T 超大月流量旗舰档",
+  "description": "可信云覆盖 60G、150G、300G、600G 到 1.2T 共五档工整的月付体系，入门 15 元/60G、25 元基础版即给 150G，最高 200 元旗舰版提供 1.2T 月流量，适合有明确大流量月度需求或按月递增流量的用户，优惠码 kxy80。",
+  "highlights": [
+    "15 元/60G 月付小包起步，25 元基础版提供 150G 流量",
+    "最高 200 元旗舰版提供 1.2T 超大月流量，覆盖重度下载与多媒体场景",
+    "五档月付梯度规整，支持优惠码 kxy80 核验实时折扣"
+  ],
+  "officialUrl": "https://everett7623.kosingaff.com//#/?code=4PQnpXx6",
+  "registerUrl": "https://everett7623.kosingaff.com//#/?code=4PQnpXx6",
+  "promotionCode": "kxy80",
+  "promotionNote": "结算页填写优惠码 kxy80 可核验实时优惠，以官网结账页显示为准。",
+  "routeTypes": ["中转", "BGP"],
+  "protocols": ["Shadowsocks", "Trojan", "VLESS"],
+  "regions": ["香港", "台湾", "日本", "新加坡", "美国"],
+  "ipTypes": ["待核实（以控制台节点标注为准）"],
+  "clients": ["Clash Verge Rev", "V2RayN", "Shadowrocket", "Stash", "v2rayNG", "FlClash", "sing-box"],
+  "platforms": ["Windows", "macOS", "Android", "iOS", "Linux"],
+  "trafficRule": "五档均为按月重置流量周期，具体重置规则以官网下单页为准。",
+  "multiplierRule": "各节点倍率与线路分组以官网控制台实时标注为准。",
+  "deviceLimit": "具体同时在线设备上限以官网各档位说明为准。",
+  "refundPolicy": "以官网最新服务条款为准，建议先购买 15 元月付小包验证本地体验。",
+  "suitableFor": [
+    "每月需要 150G、300G 甚至 1.2T 超大月度流量的重度使用者",
+    "希望从 15 元/60G 小包起步再视情况逐级升级的按月付费用户"
+  ],
+  "pros": [
+    "15 元/60G 起步门槛低，25 元基础版给到 150G 流量较为充裕",
+    "旗舰版 1.2T 流量上限高于常见 1T 封顶档位",
+    "支持全平台主流代理客户端订阅格式"
+  ],
+  "cons": [
+    "综合长期口碑、百元内年付/不限时选项与高阶档位单价相较前两名仍有差距",
+    "100 元/200 元大额月付建议先通过 15 元小包验证本地晚高峰表现后再升档"
+  ],
+  "faq": [
+    {
+      "q": "可信云 25 元给 150G，为什么在总榜排第六？",
+      "a": "好用梯子总榜不以单一流量数字论高低，而是综合考量晚高峰稳定度、线路冗余、套餐灵活度（是否覆盖年付小包与不限时包）以及客服工单响应效率。可信云在大月流量梯度上有特色，适合明确需要 150G—1.2T 月付的用户参考。"
+    },
+    {
+      "q": "可信云优惠码 kxy80 如何使用？",
+      "a": "通过官方入口注册后，在套餐结账页优惠码栏输入 kxy80 并验证即可查看实时折后金额。"
+    }
+  ],
+  "lastVerified": "2026-12-21",
+  "sources": [
+    {
+      "label": "可信云官方入口与套餐价格核对",
+      "url": "https://everett7623.kosingaff.com//#/?code=4PQnpXx6",
+      "note": "核实优惠码 kxy80 及五档打折前月付原价",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "verificationStatus": "verified"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "brand-sujie",
+  "archiveCode": "TA-04",
+  "name": "速界",
+  "slug": "sujie",
+  "status": "active",
+  "featured": true,
+  "tagline": "15 元/月 50G 起步 · 25 元极速版给 130G 的细分月付梯队",
+  "description": "速界采用五档递进月付体系，从 15 元/50G 基础版起步，25 元极速版提供 130G 流量（高于常见的 100G 档），向上延伸至 260G、550G 与 1T 跃迁版，适合按月精准匹配流量档位的用户，优惠码 sujie888。",
+  "highlights": [
+    "15 元/月 50G 起步门槛低，25 元极速版给到 130G 流量冗余",
+    "五档覆盖 50G / 130G / 260G / 550G / 1T，方便按月灵活调整",
+    "结算支持优惠码 sujie888，主流多端客户端均可导入订阅"
+  ],
+  "officialUrl": "https://pygllc.speedworldaff.cc/#/?code=7s0EsI7w",
+  "registerUrl": "https://pygllc.speedworldaff.cc/#/?code=7s0EsI7w",
+  "promotionCode": "sujie888",
+  "promotionNote": "结账页面可填入优惠码 sujie888 验证当前实时折扣。",
+  "routeTypes": ["中转", "BGP"],
+  "protocols": ["Shadowsocks", "Trojan", "VLESS"],
+  "regions": ["香港", "台湾", "日本", "新加坡", "美国"],
+  "ipTypes": ["待核实（以控制台节点标注为准）"],
+  "clients": ["Clash Verge Rev", "V2RayN", "Shadowrocket", "Stash", "v2rayNG", "FlClash", "sing-box"],
+  "platforms": ["Windows", "macOS", "Android", "iOS", "Linux"],
+  "trafficRule": "常规月付套餐按月重置流量，具体重置周期以官网购买页说明为准。",
+  "multiplierRule": "各节点倍率规则以官网控制台最新节点列表标注为准。",
+  "deviceLimit": "具体同时在线设备数以官网各档位参数说明为准。",
+  "refundPolicy": "以官网最新政策为准，建议首次使用先通过月付验证本地网络表现。",
+  "suitableFor": [
+    "月流量正好落在 100G—130G、想选 25 元极速版的用户",
+    "偏好纯月付管理、需要 550G 或 1T 独立月度流量的用户",
+    "需要补充独立上游线路作为多线备份的用户"
+  ],
+  "pros": [
+    "15 元/50G 试错成本低，25 元档位给到 130G 比常规 100G 多出 30G 缓冲",
+    "五档阶梯平滑，配合优惠码 sujie888 入手灵活",
+    "兼容 Windows、macOS、Android、iOS 与 Linux 主流订阅客户端"
+  ],
+  "cons": [
+    "50 元超速版（260G）与 200 元跃迁版（1T）在横向比价中单价高于前两名品牌",
+    "暂未收录百元内限时年付小包或不限时流量包"
+  ],
+  "faq": [
+    {
+      "q": "速界和快狸同为 15 元起步，差别在哪里？",
+      "a": "两者基础档均为 15 元/50G，但中档分化明显：速界 25 元档给 130G、50 元档给 260G；快狸 22 元给 100G、35 元直接给到 250G。若需求在 130G 左右速界极速版贴合度高，若需求在 250G 左右快狸灵狸单价更低。"
+    },
+    {
+      "q": "速界优惠码 sujie888 在哪里生效？",
+      "a": "登录速界官网选择套餐进入结算页后，输入 sujie888 点击核验即可查看折后实付价格。"
+    }
+  ],
+  "lastVerified": "2026-12-21",
+  "sources": [
+    {
+      "label": "速界官方入口与套餐价格核对",
+      "url": "https://pygllc.speedworldaff.cc/#/?code=7s0EsI7w",
+      "note": "核实优惠码 sujie888 及五档打折前月付原价",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "verificationStatus": "verified"
+}

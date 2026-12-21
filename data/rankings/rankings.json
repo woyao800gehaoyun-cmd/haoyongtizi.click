@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "cycle": "2026—2027",
+  "updatedAt": "2026-12-21",
+  "methodology": "好用梯子排行榜与品牌数据库分离维护。排序综合评估日常稳定性、线路冗余架构、套餐灵活度（月付/年付/不限时覆盖）、客户端兼容性及客服工单响应效率，不以单一标价或宣传带宽作为唯一依据。",
+  "entries": [
+    {
+      "rank": 1,
+      "brandId": "brand-guangnianti",
+      "brandSlug": "guangnianti",
+      "editorialBadge": "总榜首位 · 综合均衡",
+      "positioning": "稳定主力 + 89 元年付/不限时双小包",
+      "recommendReason": "中转/BGP/IEPL 架构与工单响应均衡，18 元/120G 月付起步合理，并同时给出 89 元年付小包与 89 元 200G 不限时包。",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "rank": 2,
+      "brandId": "brand-jilianyun",
+      "brandSlug": "jilianyun",
+      "editorialBadge": "年付/大流量标杆",
+      "positioning": "96 元/年（60G/月）+ 1T 高阶月付",
+      "recommendReason": "96 元/年（每月 60G）限时年付性价比突出，500G 与 1T 重度月付单价在同梯队中优势明显，兼备 600G 不限时方案。",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "rank": 3,
+      "brandId": "brand-kuaili",
+      "brandSlug": "kuaili",
+      "editorialBadge": "低门槛灵活月付",
+      "positioning": "15 元起步 + 35 元 250G 灵狸档",
+      "recommendReason": "15 元/50G 降低月付试错成本，中档灵狸（35 元/250G）在中流量区间具备突出单 GB 性价比。",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "rank": 4,
+      "brandId": "brand-sujie",
+      "brandSlug": "sujie",
+      "editorialBadge": "中档扩容月付",
+      "positioning": "15 元起步 + 25 元 130G 极速版",
+      "recommendReason": "五档纯月付梯度细腻，25 元极速版给到 130G 流量，适合月用量卡在 100G—130G 的按月付费人群。",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "rank": 5,
+      "brandId": "brand-bianyuanjiedian",
+      "brandSlug": "bianyuanjiedian",
+      "editorialBadge": "极简单一月付",
+      "positioning": "25 元/月 100G 清晰备用通道",
+      "recommendReason": "单一基础月付结构直白透明，适合追求清晰账单或构建双品牌冗余备用通道的用户。",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "rank": 6,
+      "brandId": "brand-kexinyun",
+      "brandSlug": "kexinyun",
+      "editorialBadge": "超大月流量覆盖",
+      "positioning": "15 元/60G 起步 · 最高 1.2T 旗舰",
+      "recommendReason": "25 元基础版即给 150G，最高 200 元旗舰版提供 1.2T 月流量，适合有明确超大月流量需求的用户。",
+      "updatedAt": "2026-12-21"
+    }
+  ]
+}

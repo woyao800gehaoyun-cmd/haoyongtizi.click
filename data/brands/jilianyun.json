@@ -1,0 +1,63 @@
+{
+  "id": "brand-jilianyun",
+  "archiveCode": "TA-02",
+  "name": "极连云",
+  "slug": "jilianyun",
+  "status": "active",
+  "featured": true,
+  "tagline": "96 元/年（每月 60G）年付标杆 · 100G 至 1T 大流量月付完整覆盖",
+  "description": "极连云在 2026—2027 好用梯子档案中排位第二，同样以线路平稳度与工单响应速度见长。其主打的 96 元/年（每月 60G）限时年付套餐兼顾价格与额度，同时提供从 18 元/100G 到 122 元/1T 的全梯度月付及 399 元 600G 不限时包，优惠码 JLY888。",
+  "highlights": [
+    "首推 96 元/年（每月 60G）限时年付套餐，折合月均 8 元且支持 JLY888 核验折扣",
+    "大流量月付性价比突出：500G 档位 60 元/月、1T 尊享档位 122 元/月（折前）",
+    "兼备 399 元 600G 大容量不限时流量包，适合长期高流量备用需求"
+  ],
+  "officialUrl": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+  "registerUrl": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+  "promotionCode": "JLY888",
+  "promotionNote": "结算页输入优惠码 JLY888 核验实时折扣，具体是否叠加活动套餐以结账页显示为准。",
+  "routeTypes": ["中转", "BGP", "IEPL"],
+  "protocols": ["Shadowsocks", "Trojan", "VLESS", "Hysteria2"],
+  "regions": ["香港", "台湾", "日本", "新加坡", "美国", "欧洲"],
+  "ipTypes": ["待核实（以控制台节点标注为准）"],
+  "clients": ["Clash Verge Rev", "V2RayN", "Shadowrocket", "Stash", "Quantumult X", "v2rayNG", "FlClash", "sing-box"],
+  "platforms": ["Windows", "macOS", "Android", "iOS", "Linux"],
+  "trafficRule": "限时年付按月重置 60G；常规月付按月周期重置；399 元 600G 不限时包不设月度清零、用完为止。",
+  "multiplierRule": "各节点倍率与线路分组以官网控制台节点清单实时公示为准。",
+  "deviceLimit": "支持多平台主流客户端导入，具体同时在线设备数以官网套餐详情为准。",
+  "refundPolicy": "以官网最新服务条款为准，建议先确认本地运营商与客户端配置环境。",
+  "suitableFor": [
+    "每月固定消耗 40G—60G、希望通过 96 元年付省去月度续费麻烦的理性用户",
+    "每月需要 500G 至 1T 大流量、关注单 GB 成本的开发者与多媒体使用者",
+    "需要大容量 600G 不限时流量包做跨年度冗余的用户"
+  ],
+  "pros": [
+    "96 元/年（每月 60G）年付小包额度宽裕，年度综合成本低",
+    "500G（60 元）与 1T（122 元）高阶月付定价在同档品牌中具备明显价格优势",
+    "全平台主流客户端兼容完整，从轻度到重度可平滑升级"
+  ],
+  "cons": [
+    "不限时套餐门槛为 399 元/600G，对只需小额不限时备用的用户初期投入偏高",
+    "限时年付活动档位受官方开放窗口影响，下单前需确认库存与折扣规则"
+  ],
+  "faq": [
+    {
+      "q": "极连云与光年梯在套餐结构上有什么核心差异？",
+      "a": "两家均属于第一梯队：光年梯的优势在于 89 元即可入手年付（50G/月）或 200G 不限时包，且基础月付 18 元给到 120G；极连云的优势在于 96 元年付每月给到 60G，以及 500G（60 元）和 1T（122 元）大流量月付的单位成本更低。"
+    },
+    {
+      "q": "极连云优惠码 JLY888 在哪里输入？",
+      "a": "注册并选择套餐后，在结算页面的优惠码栏输入 JLY888 并验证，系统会显示实际应付金额。"
+    }
+  ],
+  "lastVerified": "2026-12-21",
+  "sources": [
+    {
+      "label": "极连云官方入口与套餐价格核对",
+      "url": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+      "note": "核实优惠码 JLY888 及六档打折前官方标价",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "verificationStatus": "verified"
+}

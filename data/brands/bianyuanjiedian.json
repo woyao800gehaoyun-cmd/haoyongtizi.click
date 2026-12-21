@@ -1,0 +1,62 @@
+{
+  "id": "brand-bianyuanjiedian",
+  "archiveCode": "TA-05",
+  "name": "边缘节点",
+  "slug": "bianyuanjiedian",
+  "status": "active",
+  "featured": true,
+  "tagline": "极简单一月付架构 · 25 元/月 100G 规则直白透明",
+  "description": "边缘节点主打精简直观的固定月付方案，核心公开档位为 25 元/月 100G（打折前），避免在繁复档位间反复比价，适合习惯固定月度预算或需要独立上游线路作为第二备用通道的用户，优惠码 xk808。",
+  "highlights": [
+    "核心基础档位规则直白：25 元/月 100G，减少选型干扰",
+    "结算可填写优惠码 xk808 核验实时折扣",
+    "支持主流 Clash Verge Rev、V2RayN、Shadowrocket 与 sing-box 订阅导入"
+  ],
+  "officialUrl": "https://wep.edgenovaaff.com/#/?code=4wmwcLDL",
+  "registerUrl": "https://wep.edgenovaaff.com/#/?code=4wmwcLDL",
+  "promotionCode": "xk808",
+  "promotionNote": "结算页输入优惠码 xk808 核验当前折扣，具体适用周期以官网实时显示为准。",
+  "routeTypes": ["中转", "BGP"],
+  "protocols": ["Shadowsocks", "Trojan", "VLESS"],
+  "regions": ["香港", "台湾", "日本", "新加坡", "美国"],
+  "ipTypes": ["待核实（以控制台节点标注为准）"],
+  "clients": ["Clash Verge Rev", "V2RayN", "Shadowrocket", "Stash", "v2rayNG", "sing-box"],
+  "platforms": ["Windows", "macOS", "Android", "iOS", "Linux"],
+  "trafficRule": "基础月付套餐按月重置 100G 流量，其余高阶档位以官网控制台实时展示为准。",
+  "multiplierRule": "具体节点倍率以官网最新节点清单公示为准。",
+  "deviceLimit": "具体同时在线设备数以官网套餐说明为准。",
+  "refundPolicy": "以官网最新服务条款为准，建议先单月体验本地运营商表现。",
+  "suitableFor": [
+    "每月稳定消耗 80G—100G、偏好清晰单一月付账单的个人用户",
+    "已有主力线路、希望补充一条独立品牌作为双线冗余的开发者与办公人群"
+  ],
+  "pros": [
+    "套餐规则极简直接，25 元/100G 无复杂包装",
+    "叠加优惠码 xk808 后月付成本可控，适合作为备用通道",
+    "主流桌面与移动端客户端订阅兼容性良好"
+  ],
+  "cons": [
+    "25 元/100G 的基础原价门槛高于光年梯（18 元/120G）和极连云（18 元/100G）",
+    "当前已核实公开套餐梯度较单一，暂未收录百元内年付或不限时小包"
+  ],
+  "faq": [
+    {
+      "q": "边缘节点适合作为主力还是备用线路？",
+      "a": "如果每月流量稳定在 80G—100G 且追求规则简单，可直接做主力月付；如果更看重高性价比年付或大流量阶梯，通常建议用前两梯队品牌做主力，边缘节点作为独立备用线路。"
+    },
+    {
+      "q": "边缘节点优惠码 xk808 怎么使用？",
+      "a": "通过官方入口注册登录后，在订单结算页填入 xk808 并验证即可查看实时折后价。"
+    }
+  ],
+  "lastVerified": "2026-12-21",
+  "sources": [
+    {
+      "label": "边缘节点官方入口与基础套餐核对",
+      "url": "https://wep.edgenovaaff.com/#/?code=4wmwcLDL",
+      "note": "核实优惠码 xk808 及 25 元/月 100G 基础套餐原价",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "verificationStatus": "verified"
+}

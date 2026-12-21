@@ -1,0 +1,63 @@
+{
+  "id": "brand-kuaili",
+  "archiveCode": "TA-03",
+  "name": "快狸",
+  "slug": "kuaili",
+  "status": "active",
+  "featured": true,
+  "tagline": "15 元/月 50G 低门槛月付 · 灵狸 35 元 250G 中档高性价比",
+  "description": "快狸定位清晰的按月付费服务体系，15 元/月 50G 起步降低了初次体验的资金门槛，中档灵狸套餐（35 元/月 250G）在 200G—250G 区间单 GB 成本表现突出，全系提供五档月付梯度，结账支持优惠码 kl888。",
+  "highlights": [
+    "15 元/月 50G 基础月付入门门槛低，适合先按月验证本地宽带线路质量",
+    "中档灵狸套餐 35 元/月给到 250G 流量，在中度月付区间性价比突出",
+    "五档月付覆盖 50G、100G、250G、500G 与 1T，支持优惠码 kl888"
+  ],
+  "officialUrl": "https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY",
+  "registerUrl": "https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY",
+  "promotionCode": "kl888",
+  "promotionNote": "结算页输入优惠码 kl888 核验实时折扣，具体折扣幅度以官网结账页为准。",
+  "routeTypes": ["中转", "BGP"],
+  "protocols": ["Shadowsocks", "Trojan", "VLESS"],
+  "regions": ["香港", "台湾", "日本", "新加坡", "美国"],
+  "ipTypes": ["待核实（以控制台节点标注为准）"],
+  "clients": ["Clash Verge Rev", "V2RayN", "Shadowrocket", "Stash", "v2rayNG", "FlClash", "sing-box"],
+  "platforms": ["Windows", "macOS", "Android", "iOS", "Linux"],
+  "trafficRule": "按月计费周期重置流量，具体重置时间以购买日期或官网控制台说明为准。",
+  "multiplierRule": "各节点倍率以官网最新节点清单标注为准。",
+  "deviceLimit": "具体同时在线设备上限以官网各档位说明为准。",
+  "refundPolicy": "以官网服务协议为准，建议新用户先从 15 元基础版或 22 元小狸套餐起步。",
+  "suitableFor": [
+    "偏好按月灵活续费、不愿提前绑定年付周期的轻中度使用者",
+    "月流量消耗集中在 200G—250G、追求中档月付单价优势的用户",
+    "为移动端或平板单独配置低价月付备用线的用户"
+  ],
+  "pros": [
+    "15 元/月 50G 试水门槛低，按月管理预算灵活",
+    "灵狸套餐（35 元/250G）在中流量月付区间单位流量成本很有竞争力",
+    "五档月付命名与梯度规整，支持主流跨平台订阅导入"
+  ],
+  "cons": [
+    "未提供类似百元内限时年付小包或不限时流量包",
+    "500G（95 元）与 1T（180 元）高阶档位原价高于极连云同档位"
+  ],
+  "faq": [
+    {
+      "q": "快狸的五档月付中哪一档最值得优先看？",
+      "a": "轻度查资料看 15 元/50G 基础套餐；常规 100G 需求看 22 元小狸；若平时需要看高清视频或下载开发依赖包，35 元/250G 灵狸套餐在快狸体系内单位流量成本最划算。"
+    },
+    {
+      "q": "快狸优惠码 kl888 怎么用？",
+      "a": "通过官方链接注册并挑选套餐后，在结账页优惠码输入框填写 kl888 点击验证即可。"
+    }
+  ],
+  "lastVerified": "2026-12-21",
+  "sources": [
+    {
+      "label": "快狸官方入口与套餐价格核对",
+      "url": "https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY",
+      "note": "核实优惠码 kl888 及五档打折前月付原价",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "verificationStatus": "verified"
+}
