@@ -36,7 +36,7 @@ faq:
 | **第 6 名** | TA-06 | **可信云** | 中转 / BGP | 15元 / 60G | 15元/60G、25元/150G、50元/300G | 200元 / 1.2T | `kxy80` | [可信云档案](/brands/kexinyun) |
 
 先提醒一句：表里的官方直达入口都放在各自独立档案页里，这里列出几家头部品牌的核验入口，方便老熟人直达：
-- **第 1 名 光年梯**：[前往光年梯官网](https://gnt001.gntvipaff.cc/#/?code=3Nq3FpHu)（核验优惠码：`GNT80`）
+- **第 1 名 光年梯**：[前往光年梯官网](https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu)（核验优惠码：`GNT80`）
 - **第 2 名 极连云**：[前往极连云官网](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW)（核验优惠码：`JLY888`）
 - **第 3 名 快狸**：[前往快狸官网](https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY)（核验优惠码：`kl888`）
 
